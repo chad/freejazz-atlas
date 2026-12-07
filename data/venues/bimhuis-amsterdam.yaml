@@ -70,11 +70,11 @@ provenance:
   - https://en.wikipedia.org/wiki/Bimhuis
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 9b9940b8c8906ccf
+  last_crawled: '2026-12-07'
+  last_content_hash: 5d95fc836e467562
   crawl_http_status: 200
 notes: Flagship Dutch home of jazz and improvised music since 1974; programs some straighter
   jazz alongside deep improv.

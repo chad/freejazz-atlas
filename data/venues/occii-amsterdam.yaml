@@ -70,11 +70,11 @@ provenance:
   - https://en.wikipedia.org/wiki/OCCII
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 496352aa58b6bbd8
+  last_crawled: '2026-12-07'
+  last_content_hash: b3618782d9a33228
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: DIY squat venue with broad underground programming; free/improv jazz
   is occasional. Confirm improv share.'

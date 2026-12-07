@@ -69,11 +69,11 @@ provenance:
   - https://www.europejazz.net/festival/krakow-jazz-autumn
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 8bd5ee1d03c0deca
+  last_crawled: '2026-12-07'
+  last_content_hash: a39046c5334c4415
   crawl_http_status: 200
 notes: Kazimierz club at the center of Krakow's improvised-music scene; home of Krakow Jazz
   Autumn.

@@ -68,11 +68,11 @@ provenance:
   - https://en.wikipedia.org/wiki/Band_on_the_Wall
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 8dc595cd6d93bdca
+  last_crawled: '2026-12-07'
+  last_content_hash: c52145eb39eda3e8
   crawl_http_status: 200
 notes: Charity-run Manchester venue; adventurous/experimental jazz is a real strand within
   a broad world-music program.

@@ -48,10 +48,10 @@ provenance:
     why: record had no website; official site verified live
     by: maintainer:linkcheck-sweep
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: da463ff45f661c2a
+  last_crawled: '2026-12-07'
+  last_content_hash: 717440fb075a97c4
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: not re-verified this session.'

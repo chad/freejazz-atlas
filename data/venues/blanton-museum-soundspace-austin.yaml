@@ -66,11 +66,11 @@ provenance:
   - https://artsandculturetx.com/sonic-expansions-austins-experimental-music-scene/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: cea8312e060e4c28
+  last_crawled: '2026-12-07'
+  last_content_hash: e75dd0125e584df8
   crawl_http_status: 200
 notes: University art museum whose SoundSpace series brings experimental/improvised music
   into the galleries; also a No Idea Festival host.

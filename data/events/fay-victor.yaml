@@ -1,7 +1,7 @@
 artist_id: fay-victor
 artist_name: Fay Victor
 source_url: https://www.fayvictor.com/shows/
-scraped_on: '2026-11-23'
+scraped_on: '2026-12-07'
 method: jsonld
 note: 'Scraped from the artist''s own dates page. Dates without a year in the source have
   year_inferred: true. venue_id is set only where the match evidence is strong; match_note
@@ -44,22 +44,3 @@ events:
   match_score: 1.0
   match_note: name similarity 1.00; city matches (Brooklyn)
   id: 2351413ef524
-- date: '2026-11-25'
-  raw: '{"@context": "http://schema.org", "@type": "MusicEvent", "name": "American Academy
-    in Rome/On Improvisation: Sound, Space, Thought w the International Contemporary Ensemble",
-    "startDate": "2026-11-25T20:00:00+00:00", "description": "https://iceorg.org/events/aar",
-    "url": "https://www.fayvictor.com/s'
-  venue_name: America Academy of Rome
-  city: Rome
-  region: ''
-  country: Italy
-  lineup: 'American Academy in Rome/On Improvisation: Sound, Space, Thought w the International
-    Contemporary Ensemble'
-  source_url: https://www.fayvictor.com/shows/
-  artist_id: fay-victor
-  method: jsonld
-  year_inferred: false
-  venue_id: null
-  match_score: 0.51
-  match_note: 'no confident match (best: Angelo Mai, name similarity 0.36; city matches (Rome))'
-  id: 456d49d8c78b

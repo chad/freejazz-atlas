@@ -67,10 +67,10 @@ provenance:
   - https://en.wikipedia.org/wiki/The_Hideout_Inn
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 638471d0b4f49490
+  last_crawled: '2026-12-07'
+  last_content_hash: d2c6eb69afe2df96
   crawl_http_status: 200
 notes: Independent bar/venue whose weekly Immediate Sound series anchors its free-jazz programming.

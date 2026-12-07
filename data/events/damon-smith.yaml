@@ -1,7 +1,7 @@
 artist_id: damon-smith
 artist_name: Damon Smith
 source_url: http://damonmarcsmith.com
-scraped_on: '2026-11-23'
+scraped_on: '2026-12-07'
 method: text
 note: 'Scraped from the artist''s own dates page. Dates without a year in the source have
   year_inferred: true. venue_id is set only where the match evidence is strong; match_note
@@ -409,7 +409,7 @@ events:
   match_note: 'no confident match (best: Adobe Books Backroom Gallery, name similarity 0.44;
     city differs (Brunswick VIC vs San Francisco))'
   id: 3343440a4739
-- date: '2026-08-31'
+- date: '2027-08-31'
   raw: August 31st - Moon Dog Wild West ​ , Footscray VIC
   venue_name: Moon Dog Wild West ​
   city: Footscray VIC
@@ -424,7 +424,7 @@ events:
   match_score: 0.267
   match_note: 'no confident match (best: Lacking Sound Fest, name similarity 0.44; city differs
     (Footscray VIC vs Taipei))'
-  id: 2de62a2a1d90
+  id: 2ebad9c8344a
 - date: '2026-12-14'
   raw: December 14th - Moon Dog Wild West ​ , Footscray VIC
   venue_name: Moon Dog Wild West ​
@@ -632,7 +632,7 @@ events:
   match_note: 'no confident match (best: Adobe Books Backroom Gallery, name similarity 0.44;
     city differs (Brunswick VIC vs San Francisco))'
   id: 3343440a4739
-- date: '2026-08-31'
+- date: '2027-08-31'
   raw: August 31st - Moon Dog Wild West ​ , Footscray VIC
   venue_name: Moon Dog Wild West ​
   city: Footscray VIC
@@ -647,7 +647,7 @@ events:
   match_score: 0.267
   match_note: 'no confident match (best: Lacking Sound Fest, name similarity 0.44; city differs
     (Footscray VIC vs Taipei))'
-  id: 2de62a2a1d90
+  id: 2ebad9c8344a
 - date: '2026-12-14'
   raw: December 14th - Moon Dog Wild West ​ , Footscray VIC
   venue_name: Moon Dog Wild West ​

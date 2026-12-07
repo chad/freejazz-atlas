@@ -58,10 +58,10 @@ provenance:
   - https://gallery1412dotorg.wordpress.com/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 8550c4c352b5201b
+  last_crawled: '2026-12-07'
+  last_content_hash: 10b18c286ac35e6e
   crawl_http_status: 200
 notes: DIY improvised/experimental storefront.

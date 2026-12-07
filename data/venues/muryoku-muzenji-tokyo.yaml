@@ -68,11 +68,11 @@ provenance:
   - https://www.timeout.com/tokyo/music/best-gig-spots-in-koenji
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 98ce72bcb63e2051
+  last_crawled: '2026-12-07'
+  last_content_hash: 2cc888c3697e746f
   crawl_http_status: 200
 notes: Tiny experimental/noise live house under the Chuo Line tracks in Koenji (live venue
   since 2002).

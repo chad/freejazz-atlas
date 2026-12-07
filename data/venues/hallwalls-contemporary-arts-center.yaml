@@ -41,10 +41,10 @@ provenance:
   source_urls: []
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: f8aa0c688d45beee
+  last_crawled: '2026-12-07'
+  last_content_hash: 159050bf01c71e7c
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: confirm current music programming cadence.'

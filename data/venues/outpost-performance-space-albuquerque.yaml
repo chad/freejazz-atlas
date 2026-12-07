@@ -72,11 +72,11 @@ provenance:
   - https://www.newmexico.org/listing/outpost/258/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-16'
-  last_content_hash: b9f908ac2acdc4e9
+  last_crawled: '2026-12-07'
+  last_content_hash: 6ae3e31660e3dd60
   crawl_http_status: 200
 notes: Albuquerque's cornerstone nonprofit listening room; 100+ shows/year spanning jazz to
   experimental, with a dedicated alcohol-free attentive-listening ethos.

@@ -67,11 +67,11 @@ provenance:
   - https://www.stlmag.com/culture/visual-arts/wholly-bright:-the-rebirth-of-the-luminary/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: f989d13fabd7bc98
+  last_crawled: '2026-12-07'
+  last_content_hash: 43431934174cf28c
   crawl_http_status: 200
 notes: St. Louis nonprofit arts space presenting experimental music/sound as part of a broad
   interdisciplinary program (distinct from Dissonant Works).

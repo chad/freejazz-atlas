@@ -67,11 +67,11 @@ provenance:
   - https://field-notes.berlin/en/node/11544
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: cee9999c7339e85b
+  last_crawled: '2026-12-07'
+  last_content_hash: c20c0b33fdd625fb
   crawl_http_status: 200
 notes: Moabit artist-run venue/residency focused on improvised music and free jazz, founded
   2017.

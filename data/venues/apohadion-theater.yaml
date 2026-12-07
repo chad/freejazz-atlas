@@ -69,11 +69,15 @@ provenance:
   - https://space538.org/artist/kindling-fund/the-apohadion-theater/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
-    status: ok
-    http: 200
-  last_crawled: '2026-11-16'
+    checked: '2026-12-07'
+    status: blocked
+    detail: TLS negotiation failed — this checker's TLS stack is older than the server requires;
+      not evidence of closure
+  last_crawled: '2026-12-07'
   last_content_hash: 644f4b1629a2b3d5
   crawl_http_status: 200
+  last_crawl_error: 'HTTPSConnectionPool(host=''apohadiontheater.org'', port=443): Max retries
+    exceeded with url: / (Caused by SSLError(SSLError(1, ''[SSL: TLSV1_ALERT_PROTOCOL_VERSION]
+    tlsv1 alert protocol version (_ssl.c:1'
 notes: Portland ME DIY artist-run space with experimental programming; coordinates approximate
   to Hanover St.

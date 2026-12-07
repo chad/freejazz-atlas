@@ -69,12 +69,12 @@ provenance:
   - https://missionlocal.org/venue/red-poppy-art-house/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
     final_url: https://redpoppyarthouse.org/
-  last_crawled: '2026-11-23'
-  last_content_hash: 18e6cd2318daf736
+  last_crawled: '2026-12-07'
+  last_content_hash: 18b7d9c81a7bcc81
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: intimate Mission arts house with broad multidisciplinary program; confirm
   current cadence of improvised/experimental music specifically.'

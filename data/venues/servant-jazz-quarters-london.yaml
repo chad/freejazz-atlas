@@ -68,11 +68,11 @@ provenance:
   - https://www.timeout.com/london/music/sjq
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
-    status: unreachable
-    detail: 'URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>'
-  last_crawled: '2026-11-23'
-  last_content_hash: 267c1fde1670f14c
+    checked: '2026-12-07'
+    status: ok
+    http: 200
+  last_crawled: '2026-12-07'
+  last_content_hash: b45f6c98f6e56e52
   crawl_http_status: 200
   last_crawl_error: 'HTTPConnectionPool(host=''servantjazzquarters.com'', port=80): Max retries
     exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host=''servantjazzquarters.com'',

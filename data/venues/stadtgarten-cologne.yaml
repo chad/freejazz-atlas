@@ -69,11 +69,11 @@ provenance:
   - https://www.europejazz.net/members/stadtgarten-koln
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 925122d78e39e55a
+  last_crawled: '2026-12-07'
+  last_content_hash: 0945e072d847c405
   crawl_http_status: 200
 notes: Large European centre for jazz and contemporary/improvised music; broad program, 400+
   events a year.

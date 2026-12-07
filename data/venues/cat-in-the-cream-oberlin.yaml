@@ -67,11 +67,11 @@ provenance:
   - https://timara.oberlin.edu/recap-oberlin-improv-fest-2023-1657/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: f91530365aa0be18
+  last_crawled: '2026-12-07'
+  last_content_hash: 9bb5841d4e77f50f
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: Oberlin coffeehouse tied to the Jazz Forum, TIMARA and Oberlin Improv
   Fest; academic-calendar-driven, largely student programming. Coordinates approximate to

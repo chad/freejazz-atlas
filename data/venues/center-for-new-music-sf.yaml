@@ -73,12 +73,11 @@ provenance:
   - https://www.sfcv.org/venues/center-new-music
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
-    status: blocked
-    http: 403
-    detail: HTTP 403
-  last_crawled: '2026-11-23'
-  last_content_hash: bf1926f02bcfff39
+    checked: '2026-12-07'
+    status: ok
+    http: 200
+  last_crawled: '2026-12-07'
+  last_content_hash: f2d5152a41b04d28
   crawl_http_status: 200
 notes: Downtown SF nonprofit new-music center; balances curated experimental/improv concerts
   with rehearsal and community use.

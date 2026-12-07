@@ -67,10 +67,10 @@ provenance:
   - https://en.wikipedia.org/wiki/High_Zero
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 3f68f6da46576ee9
+  last_crawled: '2026-12-07'
+  last_content_hash: fee09d59a51411ef
   crawl_http_status: 200
 notes: Runs inside Normals Books & Records; sibling to the High Zero festival.

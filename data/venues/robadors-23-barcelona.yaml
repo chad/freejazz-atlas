@@ -67,10 +67,10 @@ provenance:
   - https://www.barcelona-metropolitan.com/locations/23-robadors-barcelona-music-venue/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: d6e855587b60a137
+  last_crawled: '2026-12-07'
+  last_content_hash: 8cd53b0231509e38
   crawl_http_status: 200
 notes: Tiny Raval bar with a weekly free-leaning jazz jam among a broad live-music program.

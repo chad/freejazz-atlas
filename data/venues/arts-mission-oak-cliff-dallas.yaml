@@ -69,11 +69,11 @@ provenance:
   - https://artsandculturetx.com/a-brief-survey-of-experimental-music-in-houston/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 3f7551cbd734376b
+  last_crawled: '2026-12-07'
+  last_content_hash: 55af064b83b402d5
   crawl_http_status: 200
 notes: Nonprofit Oak Cliff arts center in a converted church; hosts experimental/improvised
   interdisciplinary work. Regularity of dedicated improv programming not fully verified.

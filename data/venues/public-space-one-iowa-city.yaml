@@ -71,11 +71,11 @@ provenance:
   - https://www.publicspaceone.com/visit
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 0963dcd8355a1853
+  last_crawled: '2026-12-07'
+  last_content_hash: f97b709d785a3fb1
   crawl_http_status: 200
   alias_sources:
   - 'on': '2026-08-17'

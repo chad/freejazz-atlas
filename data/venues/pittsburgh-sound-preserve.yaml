@@ -69,13 +69,13 @@ provenance:
   - https://www.pghsoundpreserve.org/about-us
   - https://www.pghsoundpreserve.org/tough-pill-1
   - https://www.pghsoundpreserve.org/calendar
-  needs_human_review: false
+  needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-08-17'
-  last_content_hash: d3fe012d74834b50
+  last_crawled: '2026-12-07'
+  last_content_hash: 07275b700d606386
   crawl_http_status: 200
 notes: Nomadic Pittsburgh improvised-music organization; Open Improvisation Lab regularly
   at Bantha Tea Bar (coordinates), with the Foundation series and touring bookings across

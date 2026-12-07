@@ -67,11 +67,11 @@ provenance:
   - https://www.jazzatelier.at/kaleidophon/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-09-28'
-  last_content_hash: dd9d14079ebffc24
+  last_crawled: '2026-12-07'
+  last_content_hash: 37e649548a725bf1
   crawl_http_status: 200
 notes: Upper Austrian association hosting the Kaleidophon festival for free/improvised and
   contemporary music since 1986.

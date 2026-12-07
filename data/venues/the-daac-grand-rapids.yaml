@@ -66,11 +66,11 @@ provenance:
   - https://localspins.com/the-daac-in-grand-rapids-returns-to-its-s-division-avenue-roots-in-larger-inclusive-space/
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: ac215c1287cd4aef
+  last_crawled: '2026-12-07'
+  last_content_hash: 9beea015e2d93137
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: volunteer-run DIY collective that hosts improv sessions and experimental
   shows; confirm current cadence of improv-specific programming at the new S. Division location.'

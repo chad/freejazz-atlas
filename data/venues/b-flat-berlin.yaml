@@ -68,11 +68,11 @@ provenance:
   - https://en.wikipedia.org/wiki/B-flat_(jazz_club)
   needs_human_review: true
   link_check:
-    checked: '2026-11-23'
+    checked: '2026-12-07'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 8f666010c5b5367d
+  last_crawled: '2026-12-07'
+  last_content_hash: 1f4561af2ed0e737
   crawl_http_status: 200
 notes: Mainstream Berlin jazz club that programs free/experimental jazz occasionally; supportive
   rather than dedicated.
