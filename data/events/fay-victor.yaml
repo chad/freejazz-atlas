@@ -1,7 +1,7 @@
 artist_id: fay-victor
 artist_name: Fay Victor
 source_url: https://www.fayvictor.com/shows/
-scraped_on: '2026-12-07'
+scraped_on: '2026-12-14'
 method: jsonld
 note: 'Scraped from the artist''s own dates page. Dates without a year in the source have
   year_inferred: true. venue_id is set only where the match evidence is strong; match_note
@@ -25,22 +25,3 @@ events:
   match_note: 'no confident match (best: IBeam Brooklyn, name similarity 0.30; city matches
     (Brooklyn))'
   id: 5ea26d95212f
-- date: '2026-12-11'
-  raw: '{"@context": "http://schema.org", "@type": "MusicEvent", "name": "International Contemporary
-    Ensemble x Tri-Centric plays Anthony Braxton\u2019s Thunder Music - Darmstadt at 80",
-    "startDate": "2026-12-11T20:00:00+00:00", "description": "https://iceorg.org/events/darmstadt-at-80",
-    "url": "https://www'
-  venue_name: Roulette
-  city: Brooklyn
-  region: NY
-  country: ''
-  lineup: International Contemporary Ensemble x Tri-Centric plays Anthony Braxton’s Thunder
-    Music - Darmstadt at 80
-  source_url: https://www.fayvictor.com/shows/
-  artist_id: fay-victor
-  method: jsonld
-  year_inferred: false
-  venue_id: roulette-intermedium
-  match_score: 1.0
-  match_note: name similarity 1.00; city matches (Brooklyn)
-  id: 2351413ef524

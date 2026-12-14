@@ -70,11 +70,11 @@ provenance:
   - https://www.downtownithaca.com/venue/the-cherry-arts/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: b899e72c06d6aba3
+  last_crawled: '2026-12-14'
+  last_content_hash: 74943f32d7d76dd8
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: experimentation-focused multi-arts venue, but confirm how central free/improvised
   music is versus theater/dance programming.'

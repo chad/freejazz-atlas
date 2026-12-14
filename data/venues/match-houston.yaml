@@ -71,11 +71,11 @@ provenance:
   - https://artsandculturetx.com/a-brief-survey-of-experimental-music-in-houston/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 8dd79e62ba7489c2
+  last_crawled: '2026-12-14'
+  last_content_hash: 1159f92168c50725
   crawl_http_status: 200
 notes: Nonprofit multidisciplinary arts center; hosts new-music/experimental events as part
   of a wide program. Frequency of specifically improv/free programming not fully verified.

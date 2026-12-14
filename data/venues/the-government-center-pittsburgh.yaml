@@ -70,11 +70,11 @@ provenance:
   - https://arcane.city/events/8132
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 7e4a8b814b5a804c
+  last_crawled: '2026-12-14'
+  last_content_hash: ed38dfeb09230e83
   crawl_http_status: 200
   last_crawl_error: 'HTTPSConnectionPool(host=''www.thegovernmentcenter.com'', port=443):
     Max retries exceeded with url: / (Caused by SSLError(SSLError(1, ''[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE]

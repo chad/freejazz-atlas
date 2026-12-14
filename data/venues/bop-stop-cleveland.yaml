@@ -68,11 +68,11 @@ provenance:
   - https://www.thisiscleveland.com/locations/bop-stop-@-the-music-settlement
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: f2cad4833b8d4abd
+  last_crawled: '2026-12-14'
+  last_content_hash: af33e3d36df94698
   crawl_http_status: 200
 notes: Nonprofit Cleveland listening room; strong jazz program with a meaningful creative-music
   share (score reflects mainstream-leaning calendar).

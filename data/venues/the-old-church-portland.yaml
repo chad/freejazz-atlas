@@ -71,11 +71,11 @@ provenance:
   - https://www.travelportland.com/meetings/hotel-venue-finder/the-old-church-concert-hall/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 11195333ab963777
+  last_crawled: '2026-12-14'
+  last_content_hash: 2c026a972ea9866a
   crawl_http_status: 200
 notes: Historic 1882 nonprofit concert hall; a strong listening room that programs adventurous/new
   music occasionally within a broad calendar.

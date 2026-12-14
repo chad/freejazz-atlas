@@ -64,11 +64,11 @@ provenance:
   - https://www.e-flux.com/directory/1485/contemporary-arts-center
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 87da3ba938cf93bd
+  last_crawled: '2026-12-14'
+  last_content_hash: 8fa51de9d48cb4ea
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: Cincinnati''s flagship contemporary art museum presents performance/new
   media and occasional experimental sound, but improvised music is incidental. Cincinnati''s

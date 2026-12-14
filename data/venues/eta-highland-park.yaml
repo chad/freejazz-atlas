@@ -71,10 +71,10 @@ provenance:
   - https://intlanthem.bandcamp.com/album/the-way-out-of-easy
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: skipped
-  last_crawled: '2026-12-07'
-  last_content_hash: 1870441ca9375001
+  last_crawled: '2026-12-14'
+  last_content_hash: 015351425ec1273f
   crawl_http_status: 200
 notes: CLOSED Dec 2023. Highland Park bar whose Jeff Parker Monday residency anchored a major
   LA experimental-improv community; score reflects its active-era programming. Legacy entry.

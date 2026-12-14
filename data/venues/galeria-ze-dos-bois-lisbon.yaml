@@ -69,11 +69,11 @@ provenance:
   - https://www.timeout.com/lisbon/art/zdb-galeria-ze-dos-bois
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 453c5619df33f600
+  last_crawled: '2026-12-14'
+  last_content_hash: fda9ddca28c5efba
   crawl_http_status: 200
 notes: Bairro Alto nonprofit art centre; ZDBmüzique presents experimental music, free jazz
   and noise.

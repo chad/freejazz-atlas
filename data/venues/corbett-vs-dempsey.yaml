@@ -69,11 +69,11 @@ provenance:
   - https://corbettvsdempsey.com/events/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-11-09'
-  last_content_hash: 9ccd5ccd1313d8d2
+  last_crawled: '2026-12-14'
+  last_content_hash: 7d45b59657ab017a
   crawl_http_status: 200
 notes: 'NEEDS REVIEW: gallery/label deeply tied to free jazz, but confirm current cadence
   of live concerts vs. exhibitions/releases.'

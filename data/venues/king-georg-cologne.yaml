@@ -68,11 +68,11 @@ provenance:
   - https://www.cologne-tourism.com/arts-culture/sights/detail/king-georg
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: dead
     http: 404
     detail: HTTP 404
-  last_crawled: '2026-12-07'
+  last_crawled: '2026-12-14'
   last_content_hash: 89149ecce68c52cd
   crawl_http_status: 404
 notes: Nonprofit Cologne jazz club/bar with a mostly mainstream jazz program; adventurous

@@ -75,7 +75,7 @@ provenance:
   - https://sdnews.com/bread-and-salt/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
     final_url: https://breadandsaltsandiego.org/

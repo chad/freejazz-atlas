@@ -66,12 +66,11 @@ provenance:
   - https://www.spottedbylocals.com/rome/angelo-mai/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
-    status: error
-    http: 500
-    detail: HTTP 500
-  last_crawled: '2026-12-07'
-  last_content_hash: e3b0c44298fc1c14
-  crawl_http_status: 500
+    checked: '2026-12-14'
+    status: ok
+    http: 200
+  last_crawled: '2026-12-14'
+  last_content_hash: 43187eebace65791
+  crawl_http_status: 200
 notes: Occupied DIY cultural collective; experimentation is part of the identity but the music
   program leans electronic/pop, so free-jazz/improv weight is uncertain. Address/coords approximate.

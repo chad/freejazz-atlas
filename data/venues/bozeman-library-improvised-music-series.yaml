@@ -66,12 +66,12 @@ provenance:
   - https://www.explorebigsky.com/bozeman-public-library-announces-lineup-for-improvised-music-series/52040
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
     final_url: https://www.explorebigsky.com/bozeman-public-library-announces-lineup-for-improvised-music-series
-  last_crawled: '2026-12-07'
-  last_content_hash: a00459e82467a06b
+  last_crawled: '2026-12-14'
+  last_content_hash: 00de9aaf222bcf82
   crawl_http_status: 200
 notes: A dedicated free improvised-music series at the Bozeman Public Library, directed by
   Craig Hall. Verified via a single Explore Big Sky article; current-season status should

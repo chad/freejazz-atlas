@@ -69,11 +69,11 @@ provenance:
   - https://www.artshubwma.org/profile/pioneer-valley-jazz-shares
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-11-23'
-  last_content_hash: 4436c2b26d30043a
+  last_crawled: '2026-12-14'
+  last_content_hash: 958206e64d0c0ed0
   crawl_http_status: 200
 notes: Itinerant CSA-model presenter of creative/improvised music across the Pioneer Valley;
   coordinates set near Amherst.

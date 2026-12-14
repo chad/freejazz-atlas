@@ -69,10 +69,10 @@ provenance:
   - https://www.bayimproviser.com/venue/143/duende
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: skipped
-  last_crawled: '2026-12-07'
-  last_content_hash: 9a65f2278c9691df
+  last_crawled: '2026-12-14'
+  last_content_hash: d83950ac75454024
   crawl_http_status: 200
 notes: CLOSED June 2024. Uptown Oakland restaurant that hosted a notable creative/improvised-music
   series and touring improvisers for over a decade.

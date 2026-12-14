@@ -68,10 +68,10 @@ provenance:
   - https://elasticarts.org/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 499dada3a6dd417f
+  last_crawled: '2026-12-14'
+  last_content_hash: f7981d75da0208cd
   crawl_http_status: 200
 notes: Cornerstone of the Chicago improvised-music scene.

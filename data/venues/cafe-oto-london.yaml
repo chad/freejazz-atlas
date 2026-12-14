@@ -71,10 +71,10 @@ provenance:
   - https://en.wikipedia.org/wiki/Cafe_Oto
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 24b6112d37b03e87
+  last_crawled: '2026-12-14'
+  last_content_hash: 591999b19416e87c
   crawl_http_status: 200
 notes: 'Flagship UK experimental/improv venue in Dalston. ANCHOR: calibrated as a high cornerstone.'

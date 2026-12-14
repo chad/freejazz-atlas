@@ -67,11 +67,11 @@ provenance:
   - https://avanzert.com/venue/loch-wuppertal/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: c6f5471656f7ec01
+  last_crawled: '2026-12-14'
+  last_content_hash: 8331a258d30e7836
   crawl_http_status: 200
 notes: Interdisciplinary Wuppertal sociocultural space; free-improv/experimental music is
   part of a broad program. Share of improvised programming not fully verified.

@@ -68,11 +68,11 @@ provenance:
   - https://www.europejazz.net/club/jazzclub-domicil-dortmund
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 32ba1298a9a1219b
+  last_crawled: '2026-12-14'
+  last_content_hash: a2ec19a6e8d1aaf0
   crawl_http_status: 200
 notes: Long-running Dortmund forum for jazz and creative music; strong improv/avant strand
   within a broad program.

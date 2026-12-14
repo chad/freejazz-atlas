@@ -71,11 +71,11 @@ provenance:
   - https://www.wzum.org/wzum-in-the-community/2025/5/jazz-poetry-month-at-city-of-asylum-alphabet-city-north-side-p5hbd
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: d40f5d1e9874f261
+  last_crawled: '2026-12-14'
+  last_content_hash: 3ef89003957a78f9
   crawl_http_status: 200
 notes: Nonprofit literary + jazz venue on Pittsburgh's North Side; improvised music appears
   mainly through Jazz Poetry and Thursday jazz, within a broader literary program.

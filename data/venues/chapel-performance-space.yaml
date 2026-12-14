@@ -71,10 +71,10 @@ provenance:
   - https://www.nseq.org/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 3b8a1fe039e98e04
+  last_crawled: '2026-12-14'
+  last_content_hash: c4e1112b1b326465
   crawl_http_status: 200
 notes: Wayward Music Series presented by Nonsequitur and partner organizations.

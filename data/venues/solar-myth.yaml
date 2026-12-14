@@ -70,10 +70,10 @@ provenance:
   - https://www.jazztimes.com/festivals-events/scenes/phillys-ars-nova-workshop-finds-a-new-home/
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: f70253485a8b9f17
+  last_crawled: '2026-12-14'
+  last_content_hash: b6bf0c97350b2c60
   crawl_http_status: 200
 notes: Reopened 2022 in the former Boot & Saddle; presents Ars Nova Workshop programming.

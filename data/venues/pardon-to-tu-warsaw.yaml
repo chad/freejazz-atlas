@@ -68,10 +68,10 @@ provenance:
   - https://www.jazznearyou.com/warsaw/venue/pardon-to-tu
   needs_human_review: true
   link_check:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     status: ok
     http: 200
-  last_crawled: '2026-12-07'
-  last_content_hash: 24bf51f3c073de7e
+  last_crawled: '2026-12-14'
+  last_content_hash: f4bd868ec0effc60
   crawl_http_status: 200
 notes: Warsaw's leading avant-garde jazz and improvised music venue.
